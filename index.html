@@ -122,12 +122,12 @@
   <dialog id="successDialog"><div class="success"><div class="success-mark">✓</div><h2>Verkauf gespeichert</h2><div id="successAmount" class="amount"></div><p id="successPayment"></p><button class="btn" onclick="closeDialog('successDialog')">Weiterverkaufen</button></div></dialog><div id="toast" role="status"></div>
   <script>
     const DEFAULT_CATALOG=[
-      {section:'Getränke',items:[['Limonade',3,'drink'],['Kaffee',1,'drink'],['Wasser',5,'drink'],['Bier',3,'drink'],['Tee',1,'drink'],['Bier Alkoholfrei',1,'drink'],['Wein',3,'drink'],['Sekt',3,'drink']]},
+      {section:'Getränke',items:[['Limonade',3,'drink'],['Kaffee',1,'drink'],['Wasser',1,'drink'],['Bier',3,'drink'],['Tee',1,'drink'],['Bier Alkoholfrei',1,'drink'],['Wein',3,'drink'],['Sekt',3,'drink']]},
       {section:'Kinder- und Jugendvorstellungen',items:[['Kind',6,'ticket'],['Kind ermäßigt',5,'ticket'],['Erwachsen',8,'ticket'],['Erwachsen ermäßigt',7,'ticket'],['Förderticket',10,'ticket'],['Familienkarte',20,'ticket']]},
       {section:'Abendvorstellung · Kategorie 1',items:[['Normal',12,'ticket'],['Ermäßigt',9,'ticket'],['Förderticket',15,'ticket']]},
       {section:'Abendvorstellung · Kategorie 2',items:[['Normal',15,'ticket'],['Ermäßigt',10,'ticket'],['Förderticket',20,'ticket']]},
       {section:'Abendvorstellung · Kategorie 3',items:[['Normal',20,'ticket'],['Ermäßigt',15,'ticket'],['Förderticket',25,'ticket']]},
-      {section:'0er Tickets',items:[['TwoTicket',0,'ticket'],['Rausgegangen',0,'ticket'],['Online Bezahlt',0,'ticket'],['Platzhalter 1',0,'ticket'],['Platzhalter 2',0,'ticket']]}
+      {section:'0er Tickets',items:[['TwoTicket',0,'ticket'],['Rausgegangen',0,'ticket'],['Online Bezahlt',0,'ticket'],['Abundo',0,'ticket']]}
     ];
     const KEY='KKT-kasse-v1', ADMIN_PASSWORD='KKT'; let cart=[];
     function fresh(){return {catalog:structuredClone(DEFAULT_CATALOG),stats:{turnover:0,sales:0,tickets:0,drinks:0,items:0},dailySales:[]}}
